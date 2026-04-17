@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card • Lukman</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <article data-testid="test-profile-card" class="profile-card">
+      <div class="container">
+        <!-- AVATAR SECTION -->
+        <div class="avatar-section">
+          <figure>
+            <img
+              id="avatar"
+              data-testid="test-user-avatar"
+              src="https://i.pravatar.cc/512?img=68"
+              alt="Profile picture of Lukman, frontend developer from Lagos, Nigeria"
+              class="avatar"
+            />
+          </figure>
+
+          <button
+            onclick="document.getElementById('file-upload').click()"
+            class="upload-btn"
+          >
+            📸 Upload new avatar
+          </button>
+
+          <input
+            type="file"
+            id="file-upload"
+            accept="image/*"
+            style="display: none"
+            onchange="handleAvatarUpload(event)"
+          />
+
+          <p
+            style="
+              margin-top: 20px;
+              font-size: 13px;
+              color: #64748b;
+              text-align: center;
+              max-width: 200px;
+            "
+          >
+            Click to upload your own photo
+          </p>
+        </div>
+
+        <!-- CONTENT SECTION -->
+        <div class="content-section">
+          <!-- Name -->
+          <h1 data-testid="test-user-name" class="name">Lukman</h1>
+          <div class="location">
+            <span style="font-size: 18px">📍</span>
+            Lagos, Nigeria
+          </div>
+
+          <!-- Bio -->
+          <p data-testid="test-user-bio" class="bio">
+            Passionate frontend developer from Lagos, Nigeria. I craft
+            accessible, responsive, and beautiful web experiences using semantic
+            HTML, modern CSS, and vanilla JavaScript.
+          </p>
+
+          <!-- Live Time -->
+          <div class="time-container">
+            <div>
+              <div class="time-label">Current Epoch Time (ms)</div>
+            </div>
+            <div id="time-display" data-testid="test-user-time">
+              0000000000000
+            </div>
+          </div>
+
+          <!-- Social Links -->
+          <nav data-testid="test-user-social-links" class="social-section">
+            <div class="social-title">Connect with me</div>
+            <div class="social-links">
+              <a
+                href="https://x.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-user-social-twitter"
+                class="social-link"
+              >
+                𝕏 <span style="margin-left: 4px">Twitter</span>
+              </a>
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-user-social-linkedin"
+                class="social-link"
+              >
+                in <span style="margin-left: 4px">LinkedIn</span>
+              </a>
+              <a
+                href="https://github.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-user-social-github"
+                class="social-link"
+              >
+                🐙 <span style="margin-left: 4px">GitHub</span>
+              </a>
+            </div>
+          </nav>
+
+          <!-- Hobbies & Dislikes -->
+          <div class="lists-container">
+            <!-- Hobbies -->
+            <section>
+              <h3>Hobbies</h3>
+              <ul data-testid="test-user-hobbies" class="list">
+                <li>Building beautiful user interfaces</li>
+                <li>Exploring modern frontend architecture</li>
+                <li>Street photography around Lagos</li>
+                <li>Playing chess and strategy games</li>
+              </ul>
+            </section>
+
+            <!-- Dislikes -->
+            <section>
+              <h3>Dislikes</h3>
+              <ul data-testid="test-user-dislikes" class="list">
+                <li>Non-responsive websites</li>
+                <li>Poorly accessible interfaces</li>
+                <li>Missing data-testid attributes in tests</li>
+                <li>Lagos traffic during rush hour</li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </div>
+    </article>
+  </body>
+</html>
