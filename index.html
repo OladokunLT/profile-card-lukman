@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Profile Card • Lukman</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
     <article data-testid="test-profile-card" class="profile-card">
@@ -15,8 +15,9 @@
             <img
               id="avatar"
               data-testid="test-user-avatar"
-              src="https://i.pravatar.cc/512?img=68"
-              alt="Profile picture of Lukman, frontend developer from Lagos, Nigeria"
+              loading="lazy"
+              src="./my-profile-picture.jpg"
+              alt="Profile picture of Lukman, frontend developer from Ibadan, Nigeria"
               class="avatar"
             />
           </figure>
@@ -55,14 +56,15 @@
           <h1 data-testid="test-user-name" class="name">Lukman</h1>
           <div class="location">
             <span style="font-size: 18px">📍</span>
-            Lagos, Nigeria
+            Ibadan, Nigeria
           </div>
 
           <!-- Bio -->
           <p data-testid="test-user-bio" class="bio">
-            Passionate frontend developer from Lagos, Nigeria. I craft
+            Passionate frontend developer from Ibadan, Nigeria. I craft
             accessible, responsive, and beautiful web experiences using semantic
-            HTML, modern CSS, and vanilla JavaScript.
+            HTML, modern CSS, and vanilla JavaScript, TypeScript, Reactjs and
+            Nextjs and more.
           </p>
 
           <!-- Live Time -->
@@ -80,7 +82,7 @@
             <div class="social-title">Connect with me</div>
             <div class="social-links">
               <a
-                href="https://x.com"
+                href="https://x.com/oladokun_lukman"
                 target="_blank"
                 rel="noopener noreferrer"
                 data-testid="test-user-social-twitter"
@@ -89,7 +91,7 @@
                 𝕏 <span style="margin-left: 4px">Twitter</span>
               </a>
               <a
-                href="https://linkedin.com"
+                href="https://linkedin.com/in/oladokunlt-webdev"
                 target="_blank"
                 rel="noopener noreferrer"
                 data-testid="test-user-social-linkedin"
@@ -98,7 +100,7 @@
                 in <span style="margin-left: 4px">LinkedIn</span>
               </a>
               <a
-                href="https://github.com"
+                href="https://github.com/oladokunlt"
                 target="_blank"
                 rel="noopener noreferrer"
                 data-testid="test-user-social-github"
@@ -117,8 +119,8 @@
               <ul data-testid="test-user-hobbies" class="list">
                 <li>Building beautiful user interfaces</li>
                 <li>Exploring modern frontend architecture</li>
-                <li>Street photography around Lagos</li>
-                <li>Playing chess and strategy games</li>
+                <li>Teaching and learning new technologies</li>
+                <li>Aside coding, I spend time on life science</li>
               </ul>
             </section>
 
@@ -128,13 +130,15 @@
               <ul data-testid="test-user-dislikes" class="list">
                 <li>Non-responsive websites</li>
                 <li>Poorly accessible interfaces</li>
-                <li>Missing data-testid attributes in tests</li>
-                <li>Lagos traffic during rush hour</li>
+                <li>Inaccessible code</li>
+                <li>Non-semantic HTML</li>
               </ul>
             </section>
           </div>
         </div>
       </div>
     </article>
+
+    <script src="./main.js"></script>
   </body>
 </html>
